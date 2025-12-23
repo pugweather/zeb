@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kits & Packs – Zebiven</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="enhanced-styles.css">
+</head>
+<body>
+    <div class="particles" id="particles"></div>
+    <header>
+        <nav class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="logo-container">
+                    <a href="index.html">
+                        <img src="https://zebiven.com/wp-content/uploads/2025/07/zeb_websitelog.png" alt="Zebiven" class="navbar-logo">
+                    </a>
+                </div>
+                <button id="mobile-menu-btn" class="lg:hidden text-gray-300 hover:text-cyan-400">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+                <ul class="hidden lg:flex space-x-8">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="releases.html">Releases</a></li>
+                    <li><a href="playlists.html">Playlists</a></li>
+                    <li><a href="kits-packs.html" class="text-cyan-400">Kits & Packs</a></li>
+                    <li><a href="beats.html">Beats</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <!-- Hero Banner Section -->
+    <section class="py-20 px-6">
+        <div class="container mx-auto max-w-7xl">
+            <div class="glass-card" style="padding: 4rem 3rem; background-image: url('https://images.pexels.com/photos/15603046/pexels-photo-15603046.jpeg?cs=srgb&dl=pexels-regeci-15603046.jpg&fm=jpg'); background-size: cover; background-position: center; border-radius: 24px; overflow: hidden; position: relative;">
+                <!-- Dark overlay for text readability -->
+                <div style="position: absolute; inset: 0; background: linear-gradient(135deg, rgba(0, 0, 0, 0.85) 0%, rgba(0, 0, 0, 0.75) 100%); z-index: 1;"></div>
+                
+                <div style="position: relative; z-index: 2; max-width: 700px;">
+                    <h1 class="text-5xl md:text-6xl font-bold mb-4 glow-text" style="font-family: 'Syne', sans-serif;">Kits & Sample Packs</h1>
+                    <p class="text-lg text-gray-300 mb-6 leading-relaxed">Browse through a collection of kits designed to elevate your sound</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search and Filter Section -->
+    <section class="py-8 px-6">
+        <div class="container mx-auto max-w-7xl">
+            <!-- Category Filters -->
+            <div class="mb-8">
+                <div class="flex flex-wrap gap-3 mb-3 justify-center">
+                    <button class="category-btn active" data-category="all" style="padding: 14px 60px; background: rgba(0, 229, 204, 0.15); border: 1.5px solid var(--accent-cyan); border-radius: 50px; color: var(--accent-cyan); font-weight: 600; cursor: pointer; transition: all 0.3s ease;">
+                        All
+                    </button>
+                    <button class="category-btn" data-category="free" style="padding: 14px 60px; background: rgba(255, 255, 255, 0.03); border: 1.5px solid rgba(255, 255, 255, 0.1); border-radius: 50px; color: var(--text-secondary); font-weight: 600; cursor: pointer; transition: all 0.3s ease;">
+                        Free Kits
+                    </button>
+                    <button class="category-btn" data-category="loop" style="padding: 14px 60px; background: rgba(255, 255, 255, 0.03); border: 1.5px solid rgba(255, 255, 255, 0.1); border-radius: 50px; color: var(--text-secondary); font-weight: 600; cursor: pointer; transition: all 0.3s ease;">
+                        Loop Kits
+                    </button>
+                    <button class="category-btn" data-category="vocal" style="padding: 14px 60px; background: rgba(255, 255, 255, 0.03); border: 1.5px solid rgba(255, 255, 255, 0.1); border-radius: 50px; color: var(--text-secondary); font-weight: 600; cursor: pointer; transition: all 0.3s ease;">
+                        Vocal Kits
+                    </button>
+                </div>
+                <div class="flex flex-wrap gap-3 justify-center">
+                    <button class="category-btn" data-category="vst" style="padding: 14px 60px; background: rgba(255, 255, 255, 0.03); border: 1.5px solid rgba(255, 255, 255, 0.1); border-radius: 50px; color: var(--text-secondary); font-weight: 600; cursor: pointer; transition: all 0.3s ease;">
+                        VST Expansions
+                    </button>
+                    <button class="category-btn" data-category="drum" style="padding: 14px 60px; background: rgba(255, 255, 255, 0.03); border: 1.5px solid rgba(255, 255, 255, 0.1); border-radius: 50px; color: var(--text-secondary); font-weight: 600; cursor: pointer; transition: all 0.3s ease;">
+                        Drum
+                    </button>
+                    <button class="category-btn" data-category="oneshot" style="padding: 14px 60px; background: rgba(255, 255, 255, 0.03); border: 1.5px solid rgba(255, 255, 255, 0.1); border-radius: 50px; color: var(--text-secondary); font-weight: 600; cursor: pointer; transition: all 0.3s ease;">
+                        One Shot Kits
+                    </button>
+                    <button class="category-btn" data-category="bundle" style="padding: 14px 60px; background: rgba(255, 255, 255, 0.03); border: 1.5px solid rgba(255, 255, 255, 0.1); border-radius: 50px; color: var(--text-secondary); font-weight: 600; cursor: pointer; transition: all 0.3s ease;">
+                        Bundles
+                    </button>
+                </div>
+            </div>
+
+            <!-- Search Bar -->
+            <div class="max-w-2xl mx-auto mb-12">
+                <div class="relative">
+                    <i class="fas fa-search absolute left-5 top-1/2 transform -translate-y-1/2" style="color: var(--text-dim); font-size: 18px;"></i>
+                    <input 
+                        type="text" 
+                        id="kit-search" 
+                        placeholder="Search kits and packs..."
+                        style="width: 100%; padding: 18px 24px 18px 56px; font-size: 16px; background: rgba(0, 0, 0, 0.6); border: 1.5px solid rgba(255, 255, 255, 0.08); border-radius: 50px; color: var(--text-primary); transition: all 0.3s ease;"
+                    >
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kits Grid -->
+    <section class="py-8 px-6">
+        <div class="container mx-auto max-w-7xl">
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8" id="kits-grid">
+                <!-- Anxiety Vol 1 -->
+                <div class="glass-card kit-card" data-category="free loop">
+                    <a href="kit-detail.html" style="text-decoration: none; color: inherit; display: block;">
+                        <div class="relative mb-6 rounded-lg overflow-hidden" style="height: 240px; background: linear-gradient(135deg, #1a1e2e 0%, #0f1520 100%);">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <div class="text-center">
+                                <div style="font-family: 'Syne', sans-serif; font-size: 5rem; font-weight: 700; color: rgba(0, 229, 204, 0.1);">01</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <span class="px-3 py-1 text-xs rounded-full" style="background: rgba(0, 229, 204, 0.1); color: var(--accent-cyan);">ANXIETY SERIES</span>
+                    </div>
+                    
+                    <h3 class="text-2xl font-bold mb-3" style="font-family: 'Syne', sans-serif;">Anxiety Vol 1</h3>
+                    
+                    <p class="mb-6 leading-relaxed" style="color: var(--text-secondary);">
+                        Dark atmospheric piano loops perfect for emotional, cinematic productions.
+                    </p>
+                    
+                        <div class="grid grid-cols-2 gap-3 mb-6 text-center text-sm">
+                            <div style="background: var(--secondary-dark); padding: 12px; border-radius: 8px;">
+                                <div class="font-bold" style="color: var(--accent-cyan);">20</div>
+                                <div style="color: var(--text-dim); font-size: 12px;">Loops</div>
+                            </div>
+                            <div style="background: var(--secondary-dark); padding: 12px; border-radius: 8px;">
+                                <div class="font-bold" style="color: var(--accent-cyan);">FREE</div>
+                                <div style="color: var(--text-dim); font-size: 12px;">Price</div>
+                            </div>
+                        </div>
+                    </a>
+                    
+                    <div class="flex gap-3">
+                        <button class="btn-secondary flex-1 text-center" style="padding: 0.75rem 1rem;">
+                            <i class="fas fa-shopping-cart mr-2"></i>Add to Cart
+                        </button>
+                        <a href="https://zebiven.com/product/anxiety-loop-kit/" target="_blank" class="btn-primary flex-1 text-center" style="padding: 0.75rem 1rem;">
+                            Buy Now
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Anxiety Vol 2 -->
+                <div class="glass-card kit-card" data-category="free loop">
+                    <a href="kit-detail.html" style="text-decoration: none; color: inherit; display: block;">
+                        <div class="relative mb-6 rounded-lg overflow-hidden" style="height: 240px; background: linear-gradient(135deg, #1e2e1e 0%, #0f1e0f 100%);">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <div class="text-center">
+                                <div style="font-family: 'Syne', sans-serif; font-size: 5rem; font-weight: 700; color: rgba(0, 229, 204, 0.1);">02</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <span class="px-3 py-1 text-xs rounded-full" style="background: rgba(0, 229, 204, 0.1); color: var(--accent-cyan);">ANXIETY SERIES</span>
+                    </div>
+                    
+                    <h3 class="text-2xl font-bold mb-3" style="font-family: 'Syne', sans-serif;">Anxiety Vol 2</h3>
+                    
+                    <p class="mb-6 leading-relaxed" style="color: var(--text-secondary);">
+                        Haunting melodies and atmospheric textures for dark ambient tracks.
+                    </p>
+                    
+                        <div class="grid grid-cols-2 gap-3 mb-6 text-center text-sm">
+                            <div style="background: var(--secondary-dark); padding: 12px; border-radius: 8px;">
+                                <div class="font-bold" style="color: var(--accent-cyan);">30</div>
+                                <div style="color: var(--text-dim); font-size: 12px;">Loops</div>
+                            </div>
+                            <div style="background: var(--secondary-dark); padding: 12px; border-radius: 8px;">
+                                <div class="font-bold" style="color: var(--accent-cyan);">FREE</div>
+                                <div style="color: var(--text-dim); font-size: 12px;">Price</div>
+                            </div>
+                        </div>
+                    </a>
+                    
+                    <div class="flex gap-3">
+                        <button class="btn-secondary flex-1 text-center" style="padding: 0.75rem 1rem;">
+                            <i class="fas fa-shopping-cart mr-2"></i>Add to Cart
+                        </button>
+                        <a href="https://zebiven.com/product/anxiety-loop-kit-2/" target="_blank" class="btn-primary flex-1 text-center" style="padding: 0.75rem 1rem;">
+                            Buy Now
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Anxiety Vol 3 -->
+                <div class="glass-card kit-card" data-category="free loop drum">
+                    <a href="kit-detail.html" style="text-decoration: none; color: inherit; display: block;">
+                        <div class="relative mb-6 rounded-lg overflow-hidden" style="height: 240px; background: linear-gradient(135deg, #1a2e1e 0%, #0f1e0f 100%);">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <div class="text-center">
+                                <div style="font-family: 'Syne', sans-serif; font-size: 5rem; font-weight: 700; color: rgba(0, 229, 204, 0.1);">03</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <span class="px-3 py-1 text-xs rounded-full" style="background: rgba(0, 229, 204, 0.1); color: var(--accent-cyan);">ANXIETY SERIES</span>
+                    </div>
+                    
+                    <h3 class="text-2xl font-bold mb-3" style="font-family: 'Syne', sans-serif;">Anxiety Vol 3</h3>
+                    
+                    <p class="mb-6 leading-relaxed" style="color: var(--text-secondary);">
+                        Fresh drum hits, percussive loops, and more to add rhythm to your tracks.
+                    </p>
+                    
+                        <div class="grid grid-cols-2 gap-3 mb-6 text-center text-sm">
+                            <div style="background: var(--secondary-dark); padding: 12px; border-radius: 8px;">
+                                <div class="font-bold" style="color: var(--accent-cyan);">45</div>
+                                <div style="color: var(--text-dim); font-size: 12px;">Loops</div>
+                            </div>
+                            <div style="background: var(--secondary-dark); padding: 12px; border-radius: 8px;">
+                                <div class="font-bold" style="color: var(--accent-cyan);">FREE</div>
+                                <div style="color: var(--text-dim); font-size: 12px;">Price</div>
+                            </div>
+                        </div>
+                    </a>
+                    
+                    <div class="flex gap-3">
+                        <button class="btn-secondary flex-1 text-center" style="padding: 0.75rem 1rem;">
+                            <i class="fas fa-shopping-cart mr-2"></i>Add to Cart
+                        </button>
+                        <a href="https://zebiven.com/product/anxiety-loop-kit-3/" target="_blank" class="btn-primary flex-1 text-center" style="padding: 0.75rem 1rem;">
+                            Buy Now
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+        <!-- Footer -->
+    <footer class="py-10 px-6 border-t border-gray-800">
+        <div class="container mx-auto max-w-7xl">
+            <div class="grid md:grid-cols-3 gap-16 mb-8">
+                <div>
+                    <h3 class="text-xl font-bold glow-text mb-3">ZEBIVEN</h3>
+                    <p class="text-gray-400 text-sm">Dark ambient production resources and anxiety-inducing soundscapes.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-3 text-sm" style="color: var(--accent-cyan);">Navigate</h4>
+                    <ul class="grid grid-cols-2 gap-x-4 gap-y-1 text-sm">
+                        <li><a href="index.html" class="text-gray-400 hover:text-blue-400 transition-colors">Home</a></li>
+                        <li><a href="releases.html" class="text-gray-400 hover:text-blue-400 transition-colors">Releases</a></li>
+                        <li><a href="playlists.html" class="text-gray-400 hover:text-blue-400 transition-colors">Playlists</a></li>
+                        <li><a href="kits-packs.html" class="text-gray-400 hover:text-blue-400 transition-colors">Kits & Packs</a></li>
+                        <li><a href="beats.html" class="text-gray-400 hover:text-blue-400 transition-colors">Beats</a></li>
+                        <li><a href="blog.html" class="text-gray-400 hover:text-blue-400 transition-colors">Blog</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-blue-400 transition-colors">About</a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-blue-400 transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-3 text-sm" style="color: var(--accent-cyan);">Connect</h4>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="https://discord.gg/zebiven" target="_blank" class="text-gray-400 hover:text-purple-400 transition-colors">
+                            <i class="fab fa-discord text-2xl"></i>
+                        </a>
+                        <a href="https://open.spotify.com/artist/07UXMoLz9coQ7N97pvZBYC" target="_blank" class="text-gray-400 hover:text-green-400 transition-colors">
+                            <i class="fab fa-spotify text-2xl"></i>
+                        </a>
+                        <a href="https://www.youtube.com/zebiven" target="_blank" class="text-gray-400 hover:text-red-400 transition-colors">
+                            <i class="fab fa-youtube text-2xl"></i>
+                        </a>
+                        <a href="https://www.instagram.com/zebiven" target="_blank" class="text-gray-400 hover:text-pink-400 transition-colors">
+                            <i class="fab fa-instagram text-2xl"></i>
+                        </a>
+                        <a href="https://www.tiktok.com/@zebiven" target="_blank" class="text-gray-400 hover:text-cyan-400 transition-colors">
+                            <i class="fab fa-tiktok text-2xl"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-6 text-center text-gray-500 text-sm">
+                <p> 2025 Zebiven. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="enhanced-script.js"></script>
+</body>
+</html>

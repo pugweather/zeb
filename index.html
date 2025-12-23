@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zebiven – Dark Ambient Producer</title>
+    <meta name="description" content="Dark ambient and lo-fi beats, anxiety-inducing loop kits, and atmospheric production resources">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="enhanced-styles.css">
+</head>
+<body>
+    <!-- Subtle particles -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Header -->
+    <header>
+        <nav class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="logo-container">
+                    <a href="index.html">
+                        <img src="https://zebiven.com/wp-content/uploads/2025/07/zeb_websitelog.png" alt="Zebiven" class="navbar-logo">
+                    </a>
+                </div>
+                <button id="mobile-menu-btn" class="lg:hidden text-gray-300 hover:text-cyan-400">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+                <ul class="hidden lg:flex space-x-8">
+                    <li><a href="index.html" class="text-cyan-400">Home</a></li>
+                    <li><a href="releases.html">Releases</a></li>
+                    <li><a href="playlists.html">Playlists</a></li>
+                    <li><a href="kits-packs.html">Kits & Packs</a></li>
+                    <li><a href="beats.html">Beats</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section with Background -->
+    <section class="hero-section">
+        <!-- Background with lofi aesthetic -->
+        <div class="hero-background">
+            <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?w=1920&q=80" 
+                 alt="Dark ambient music production" 
+                 loading="eager">
+        </div>
+
+        <!-- Hero Content -->
+        <div class="hero-content container">
+            <div class="fade-in max-w-6xl mx-auto" style="padding: 0 2rem;">
+                <h1 class="hero-title" style="font-family: 'Syne', sans-serif; font-size: clamp(3.5rem, 10vw, 8rem); font-weight: 900; line-height: 0.95; letter-spacing: -0.02em; margin-bottom: 3rem; text-align: center; text-transform: lowercase;">
+                    beats. kits.<br>
+                    playlists. blog
+                </h1>
+                
+                <p class="text-lg md:text-2xl mb-16 max-w-4xl mx-auto leading-relaxed" style="color: rgba(255, 255, 255, 0.7); font-weight: 300; text-align: center; letter-spacing: 0.01em;">
+                    Discover my curated ambient and lo-fi playlists, beats, kits to inspire your next track, and a blog for producers to learn and for music lovers to discover new ambient & lo-fi artists
+                </p>
+                
+                <div class="flex flex-col gap-12 justify-center items-center">
+                    <a href="https://open.spotify.com/artist/07UXMoLz9coQ7N97pvZBYC" 
+                       target="_blank" 
+                       rel="noopener noreferrer"
+                       class="btn-primary hero-cta"
+                       style="padding: 22px 56px; font-size: 18px; font-weight: 700; letter-spacing: 0.05em;">
+                        LISTEN NOW
+                    </a>
+                    
+                    <!-- Social Media Icons -->
+                    <div class="social-icons-hero">
+                        <a href="https://open.spotify.com/artist/07UXMoLz9coQ7N97pvZBYC" target="_blank" rel="noopener noreferrer" class="social-icon-hero" data-platform="spotify">
+                            <i class="fab fa-spotify"></i>
+                        </a>
+                        <a href="https://www.instagram.com/zebiven" target="_blank" rel="noopener noreferrer" class="social-icon-hero" data-platform="instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://www.tiktok.com/@zebiven" target="_blank" rel="noopener noreferrer" class="social-icon-hero" data-platform="tiktok">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                        <a href="https://www.youtube.com/zebiven" target="_blank" rel="noopener noreferrer" class="social-icon-hero" data-platform="youtube">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                        <a href="https://soundcloud.com/zebiven" target="_blank" rel="noopener noreferrer" class="social-icon-hero" data-platform="soundcloud">
+                            <i class="fab fa-soundcloud"></i>
+                        </a>
+                        <a href="https://music.apple.com/artist/zebiven" target="_blank" rel="noopener noreferrer" class="social-icon-hero" data-platform="apple">
+                            <i class="fab fa-apple"></i>
+                        </a>
+                        <a href="https://discord.gg/zebiven" target="_blank" rel="noopener noreferrer" class="social-icon-hero" data-platform="discord">
+                            <i class="fab fa-discord"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Anxiety Kits Section -->
+    <section>
+        <div class="container">
+            <div class="section-header">
+                <p class="text-sm uppercase tracking-widest mb-3" style="color: var(--accent-cyan); font-weight: 600; letter-spacing: 0.15em;">Loop Kits</p>
+                <h2 class="section-title"><strong>Unlock Your Next Hit with my kits & packs</strong></h2>
+                <p class="section-subtitle" style="color: #aaaaaa;">
+                    Browse through a wide range of kits & packs in a variety genres (West Coast, Pain, Vocal Kits, Trap, RnB & more).
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Anxiety Vol 1 -->
+                <div class="glass-card kit-card" data-category="free loop">
+                    <a href="kit-detail.html" style="text-decoration: none; color: inherit; display: block;">
+                        <div class="relative mb-4 rounded-lg overflow-hidden" style="height: 180px; background: linear-gradient(135deg, #1a1a2e 0%, #0f0f1e 100%);">
+                            <div class="absolute inset-0 flex items-center justify-center">
+                                <div class="text-center">
+                                    <div style="font-family: 'Syne', sans-serif; font-size: 3.5rem; font-weight: 700; color: rgba(0, 229, 204, 0.1);">01</div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <span class="px-2 py-1 text-xs rounded-full" style="background: rgba(0, 229, 204, 0.1); color: var(--accent-cyan);">ANXIETY SERIES</span>
+                        </div>
+                        
+                        <h3 class="text-lg font-bold mb-2" style="font-family: 'Syne', sans-serif;">Anxiety Vol 1</h3>
+                        
+                        <p class="mb-3 leading-relaxed text-xs" style="color: var(--text-secondary);">
+                            Dark atmospheric loops perfect for emotional productions.
+                        </p>
+                        
+                        <div class="grid grid-cols-2 gap-2 text-center text-xs">
+                            <div style="background: var(--secondary-dark); padding: 8px; border-radius: 6px;">
+                                <div class="font-bold" style="color: var(--accent-cyan);">32</div>
+                                <div style="color: var(--text-dim); font-size: 10px;">Loops</div>
+                            </div>
+                            <div style="background: var(--secondary-dark); padding: 8px; border-radius: 6px;">
+                                <div class="font-bold" style="color: var(--accent-cyan);">FREE</div>
+                                <div style="color: var(--text-dim); font-size: 10px;">Price</div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Anxiety Vol 2 -->
+                <div class="glass-card kit-card" data-category="free loop">
+                    <a href="kit-detail.html" style="text-decoration: none; color: inherit; display: block;">
+                        <div class="relative mb-4 rounded-lg overflow-hidden" style="height: 180px; background: linear-gradient(135deg, #1a2e3e 0%, #0f1e2e 100%);">
+                            <div class="absolute inset-0 flex items-center justify-center">
+                                <div class="text-center">
+                                    <div style="font-family: 'Syne', sans-serif; font-size: 3.5rem; font-weight: 700; color: rgba(0, 229, 204, 0.1);">02</div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <span class="px-2 py-1 text-xs rounded-full" style="background: rgba(0, 229, 204, 0.1); color: var(--accent-cyan);">ANXIETY SERIES</span>
+                        </div>
+                        
+                        <h3 class="text-lg font-bold mb-2" style="font-family: 'Syne', sans-serif;">Anxiety Vol 2</h3>
+                        
+                        <p class="mb-3 leading-relaxed text-xs" style="color: var(--text-secondary);">
+                            Dark atmospheric loops perfect for emotional productions.
+                        </p>
+                        
+                        <div class="grid grid-cols-2 gap-2 text-center text-xs">
+                            <div style="background: var(--secondary-dark); padding: 8px; border-radius: 6px;">
+                                <div class="font-bold" style="color: var(--accent-cyan);">40</div>
+                                <div style="color: var(--text-dim); font-size: 10px;">Loops</div>
+                            </div>
+                            <div style="background: var(--secondary-dark); padding: 8px; border-radius: 6px;">
+                                <div class="font-bold" style="color: var(--accent-cyan);">FREE</div>
+                                <div style="color: var(--text-dim); font-size: 10px;">Price</div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Anxiety Vol 3 -->
+                <div class="glass-card kit-card" data-category="free loop">
+                    <a href="kit-detail.html" style="text-decoration: none; color: inherit; display: block;">
+                        <div class="relative mb-4 rounded-lg overflow-hidden" style="height: 180px; background: linear-gradient(135deg, #1a2e1e 0%, #0f1e0f 100%);">
+                            <div class="absolute inset-0 flex items-center justify-center">
+                                <div class="text-center">
+                                    <div style="font-family: 'Syne', sans-serif; font-size: 3.5rem; font-weight: 700; color: rgba(0, 229, 204, 0.1);">03</div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <span class="px-2 py-1 text-xs rounded-full" style="background: rgba(0, 229, 204, 0.1); color: var(--accent-cyan);">ANXIETY SERIES</span>
+                        </div>
+                        
+                        <h3 class="text-lg font-bold mb-2" style="font-family: 'Syne', sans-serif;">Anxiety Vol 3</h3>
+                        
+                        <p class="mb-3 leading-relaxed text-xs" style="color: var(--text-secondary);">
+                            Dark atmospheric loops perfect for emotional productions.
+                        </p>
+                        
+                        <div class="grid grid-cols-2 gap-2 text-center text-xs">
+                            <div style="background: var(--secondary-dark); padding: 8px; border-radius: 6px;">
+                                <div class="font-bold" style="color: var(--accent-cyan);">45</div>
+                                <div style="color: var(--text-dim); font-size: 10px;">Loops</div>
+                            </div>
+                            <div style="background: var(--secondary-dark); padding: 8px; border-radius: 6px;">
+                                <div class="font-bold" style="color: var(--accent-cyan);">FREE</div>
+                                <div style="color: var(--text-dim); font-size: 10px;">Price</div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Anxiety Vol 4 -->
+                <div class="glass-card kit-card" data-category="free loop">
+                    <a href="kit-detail.html" style="text-decoration: none; color: inherit; display: block;">
+                        <div class="relative mb-4 rounded-lg overflow-hidden" style="height: 180px; background: linear-gradient(135deg, #2e1a1e 0%, #1e0f15 100%);">
+                            <div class="absolute inset-0 flex items-center justify-center">
+                                <div class="text-center">
+                                    <div style="font-family: 'Syne', sans-serif; font-size: 3.5rem; font-weight: 700; color: rgba(0, 229, 204, 0.1);">04</div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <span class="px-2 py-1 text-xs rounded-full" style="background: rgba(0, 229, 204, 0.1); color: var(--accent-cyan);">ANXIETY SERIES</span>
+                        </div>
+                        
+                        <h3 class="text-lg font-bold mb-2" style="font-family: 'Syne', sans-serif;">Anxiety Vol 4</h3>
+                        
+                        <p class="mb-3 leading-relaxed text-xs" style="color: var(--text-secondary);">
+                            Dark atmospheric loops perfect for emotional productions.
+                        </p>
+                        
+                        <div class="grid grid-cols-2 gap-2 text-center text-xs">
+                            <div style="background: var(--secondary-dark); padding: 8px; border-radius: 6px;">
+                                <div class="font-bold" style="color: var(--accent-cyan);">50</div>
+                                <div style="color: var(--text-dim); font-size: 10px;">Loops</div>
+                            </div>
+                            <div style="background: var(--secondary-dark); padding: 8px; border-radius: 6px;">
+                                <div class="font-bold" style="color: var(--accent-cyan);">FREE</div>
+                                <div style="color: var(--text-dim); font-size: 10px;">Price</div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="kits-packs.html" class="btn-secondary">
+                    Browse all kits
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Releases Section -->
+    <section style="background: var(--secondary-dark);">
+        <div class="container">
+            <div class="section-header">
+                <p class="text-sm uppercase tracking-widest mb-3" style="color: var(--accent-cyan); font-weight: 600; letter-spacing: 0.15em;">Featured Releases</p>
+                <h2 class="section-title"><strong>featured Spotify releases</strong></h2>
+                <p class="section-subtitle" style="color: #aaaaaa;">
+                    Check out all of my Ambient tracks on Spotify!
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6 mb-12">
+                <div style="border-radius: 12px; overflow: hidden;">
+                    <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/0rhqSxjkPI7UJzyoZcuFA6?utm_source=generator&theme=0" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                </div>
+                <div style="border-radius: 12px; overflow: hidden;">
+                    <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/0rhqSxjkPI7UJzyoZcuFA6?utm_source=generator&theme=0" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                </div>
+                <div style="border-radius: 12px; overflow: hidden;">
+                    <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/0rhqSxjkPI7UJzyoZcuFA6?utm_source=generator&theme=0" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                </div>
+                <div style="border-radius: 12px; overflow: hidden;">
+                    <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/0rhqSxjkPI7UJzyoZcuFA6?utm_source=generator&theme=0" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                </div>
+            </div>
+
+            <div class="text-center">
+                <a href="releases.html" class="btn-primary">
+                    See All My Releases
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Playlists Section -->
+    <section>
+        <div class="container">
+            <div class="section-header">
+                <p class="text-sm uppercase tracking-widest mb-3" style="color: var(--accent-cyan); font-weight: 600; letter-spacing: 0.15em;">Playlists</p>
+                <h2 class="section-title"><strong>submit your songs!</strong></h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12 mb-16 max-w-5xl mx-auto">
+                <div style="border-radius: 16px; overflow: hidden; box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);">
+                    <iframe style="border-radius:16px" src="https://open.spotify.com/embed/playlist/7Mpey5klX6pVWygiFNqY2N?utm_source=generator&theme=0" width="100%" height="480" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                </div>
+                <div style="border-radius: 16px; overflow: hidden; box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);">
+                    <iframe style="border-radius:16px" src="https://open.spotify.com/embed/playlist/4hReeuIv3LMm4sFrsVPt9k?utm_source=generator&theme=0" width="100%" height="480" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                </div>
+            </div>
+
+            <div class="text-center">
+                <a href="playlists.html" class="btn-primary">
+                    Submit Your Track
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Videos Section -->
+    <section style="background: var(--secondary-dark);">
+        <div class="container">
+            <div class="section-header">
+                <p class="text-sm uppercase tracking-widest mb-3" style="color: var(--accent-cyan); font-weight: 600; letter-spacing: 0.15em;">Featured Videos</p>
+                <h2 class="section-title"><strong>Browse My Youtube videos</strong></h2>
+                <p class="section-subtitle" style="color: #aaaaaa;">
+                    Featuring ambient singles with AMV visuals, playlists with a variety of artists and beats in a wide range of genres
+                </p>
+            </div>
+
+            <!-- Video Slider -->
+            <div class="video-slider-container">
+                <div class="video-slider" id="videoSlider">
+                    <!-- Video 1 -->
+                    <div class="video-slide active">
+                        <div class="video-wrapper">
+                            <iframe src="https://www.youtube.com/embed/QXp5YjDuoO0" 
+                                    title="YouTube video player" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                                    allowfullscreen>
+                            </iframe>
+                        </div>
+                    </div>
+                    
+                    <!-- Video 2 -->
+                    <div class="video-slide">
+                        <div class="video-wrapper">
+                            <iframe src="https://www.youtube.com/embed/kLYw-0RW_HE" 
+                                    title="YouTube video player" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                                    allowfullscreen>
+                            </iframe>
+                        </div>
+                    </div>
+                    
+                    <!-- Video 3 -->
+                    <div class="video-slide">
+                        <div class="video-wrapper">
+                            <iframe src="https://www.youtube.com/embed/oiAyYvqfFjE" 
+                                    title="YouTube video player" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                                    allowfullscreen>
+                            </iframe>
+                        </div>
+                    </div>
+                    
+                    <!-- Video 4 -->
+                    <div class="video-slide">
+                        <div class="video-wrapper">
+                            <iframe src="https://www.youtube.com/embed/NxkCB85-vUw" 
+                                    title="YouTube video player" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                                    allowfullscreen>
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slider Navigation -->
+                <button class="slider-btn prev" id="prevBtn">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="slider-btn next" id="nextBtn">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+
+                <!-- Slider Dots -->
+                <div class="slider-dots">
+                    <span class="dot active" data-slide="0"></span>
+                    <span class="dot" data-slide="1"></span>
+                    <span class="dot" data-slide="2"></span>
+                    <span class="dot" data-slide="3"></span>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="https://www.youtube.com/zebiven?sub_confirmation=1" 
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="btn-primary">
+                    Browse Youtube videos
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Preview Section -->
+    <section>
+        <div class="container">
+            <div class="section-header">
+                <p class="text-sm uppercase tracking-widest mb-3" style="color: var(--accent-cyan); font-weight: 600; letter-spacing: 0.15em;">Featured Blogs</p>
+                <h2 class="section-title"><strong>Unlock Your Creative Potential in Music</strong></h2>
+                <p class="section-subtitle" style="color: #aaaaaa;">
+                    Discover game-changing production tips, tutorials, my go-to plugins and gear, music business insight, and spotlight features on ambient and lo-fi artists
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-5">
+                <a href="blog.html" class="glass-card blog-card-link" style="text-decoration: none; display: block;">
+                    <article class="flex flex-row gap-4">
+                        <div class="relative rounded-lg overflow-hidden w-32 flex-shrink-0 bg-gradient-to-br from-orange-900 via-red-800 to-black flex items-center justify-center">
+                            <i class="fas fa-sliders-h text-4xl text-orange-400 opacity-30"></i>
+                        </div>
+                        <div class="flex flex-col flex-1">
+                            <div class="mb-2">
+                                <span class="px-2 py-1 text-xs rounded-full" style="background: rgba(0, 229, 204, 0.1); color: var(--accent-cyan);">Mixing</span>
+                            </div>
+                            <h3 class="text-sm font-bold mb-2" style="color: var(--text-primary);">
+                                Reverb Parameters Explained
+                            </h3>
+                            <p class="text-xs mb-2 leading-relaxed" style="color: var(--text-secondary);">
+                                Control how your reverb sounds, from first reflection to final tail decay...
+                            </p>
+                            <span class="text-xs font-semibold" style="color: var(--accent-cyan);">
+                                Read More <i class="fas fa-arrow-right ml-1"></i>
+                            </span>
+                        </div>
+                    </article>
+                </a>
+
+                <a href="blog.html" class="glass-card blog-card-link" style="text-decoration: none; display: block;">
+                    <article class="flex flex-row gap-4">
+                        <div class="relative rounded-lg overflow-hidden w-32 flex-shrink-0 bg-gradient-to-br from-blue-900 via-cyan-800 to-black flex items-center justify-center">
+                            <i class="fas fa-sliders-h text-4xl text-blue-400 opacity-30"></i>
+                        </div>
+                        <div class="flex flex-col flex-1">
+                            <div class="mb-2">
+                                <span class="px-2 py-1 text-xs rounded-full" style="background: rgba(0, 229, 204, 0.1); color: var(--accent-cyan);">Mixing</span>
+                            </div>
+                            <h3 class="text-sm font-bold mb-2" style="color: var(--text-primary);">
+                                Types of Reverb: Hall, Plate, Room & More
+                            </h3>
+                            <p class="text-xs mb-2 leading-relaxed" style="color: var(--text-secondary);">
+                                Seven core types of reverb in music production: Hall, plate, room, chamber...
+                            </p>
+                            <span class="text-xs font-semibold" style="color: var(--accent-cyan);">
+                                Read More <i class="fas fa-arrow-right ml-1"></i>
+                            </span>
+                        </div>
+                    </article>
+                </a>
+
+                <a href="blog.html" class="glass-card blog-card-link" style="text-decoration: none; display: block;">
+                    <article class="flex flex-row gap-4">
+                        <div class="relative rounded-lg overflow-hidden w-32 flex-shrink-0 bg-gradient-to-br from-emerald-900 via-teal-800 to-black flex items-center justify-center">
+                            <i class="fas fa-microphone-alt text-4xl text-emerald-400 opacity-30"></i>
+                        </div>
+                        <div class="flex flex-col flex-1">
+                            <div class="mb-2">
+                                <span class="px-2 py-1 text-xs rounded-full" style="background: rgba(0, 229, 204, 0.1); color: var(--accent-cyan);">Mixing</span>
+                            </div>
+                            <h3 class="text-sm font-bold mb-2" style="color: var(--text-primary);">
+                                EQ Before or After Reverb?
+                            </h3>
+                            <p class="text-xs mb-2 leading-relaxed" style="color: var(--text-secondary);">
+                                Where should the EQ go? Before the reverb? After? Learn when to use each...
+                            </p>
+                            <span class="text-xs font-semibold" style="color: var(--accent-cyan);">
+                                Read More <i class="fas fa-arrow-right ml-1"></i>
+                            </span>
+                        </div>
+                    </article>
+                </a>
+
+                <a href="blog.html" class="glass-card blog-card-link" style="text-decoration: none; display: block;">
+                    <article class="flex flex-row gap-4">
+                        <div class="relative rounded-lg overflow-hidden w-32 flex-shrink-0 bg-gradient-to-br from-rose-900 via-pink-800 to-black flex items-center justify-center">
+                            <i class="fas fa-compact-disc text-4xl text-rose-400 opacity-30"></i>
+                        </div>
+                        <div class="flex flex-col flex-1">
+                            <div class="mb-2">
+                                <span class="px-2 py-1 text-xs rounded-full" style="background: rgba(0, 229, 204, 0.1); color: var(--accent-cyan);">Production</span>
+                            </div>
+                            <h3 class="text-sm font-bold mb-2" style="color: var(--text-primary);">
+                                Lo-Fi Production: Essential Techniques
+                            </h3>
+                            <p class="text-xs mb-2 leading-relaxed" style="color: var(--text-secondary);">
+                                Master the art of lo-fi production with these essential techniques and tools...
+                            </p>
+                            <span class="text-xs font-semibold" style="color: var(--accent-cyan);">
+                                Read More <i class="fas fa-arrow-right ml-1"></i>
+                            </span>
+                        </div>
+                    </article>
+                </a>
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="blog.html" class="btn-secondary">
+                    See All Posts
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="py-20 px-6" style="background: var(--secondary-dark);">
+        <div class="container">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-8">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-3" style="font-family: 'Syne', sans-serif; color: var(--text-primary);">
+                        Join My Newsletter
+                    </h2>
+                    <p class="text-base" style="color: var(--text-secondary);">
+                        Get exclusive production tips, new releases, and free kits delivered to your inbox
+                    </p>
+                </div>
+                
+                <form class="newsletter-form" style="max-width: 600px; margin: 0 auto;">
+                    <div class="flex flex-col sm:flex-row gap-4 items-stretch">
+                        <input 
+                            type="email" 
+                            placeholder="Enter your email address" 
+                            required
+                            class="newsletter-input"
+                            style="flex: 1; padding: 18px 24px; font-size: 16px; background: rgba(0, 0, 0, 0.4); border: 1.5px solid rgba(255, 255, 255, 0.08); border-radius: 12px; color: var(--text-primary);"
+                        >
+                        <button 
+                            type="submit" 
+                            class="btn-primary"
+                            style="padding: 18px 48px; font-size: 16px; white-space: nowrap; min-width: 160px;">
+                            <strong>Subscribe</strong>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-10 px-6 border-t border-gray-800">
+        <div class="container mx-auto max-w-7xl">
+            <div class="grid md:grid-cols-3 gap-16 mb-8">
+                <div>
+                    <h3 class="text-xl font-bold glow-text mb-3">ZEBIVEN</h3>
+                    <p class="text-gray-400 text-sm">Dark ambient production resources and anxiety-inducing soundscapes.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-3 text-sm" style="color: var(--accent-cyan);">Navigate</h4>
+                    <ul class="grid grid-cols-2 gap-x-4 gap-y-1 text-sm">
+                        <li><a href="index.html" class="text-gray-400 hover:text-blue-400 transition-colors">Home</a></li>
+                        <li><a href="releases.html" class="text-gray-400 hover:text-blue-400 transition-colors">Releases</a></li>
+                        <li><a href="playlists.html" class="text-gray-400 hover:text-blue-400 transition-colors">Playlists</a></li>
+                        <li><a href="kits-packs.html" class="text-gray-400 hover:text-blue-400 transition-colors">Kits & Packs</a></li>
+                        <li><a href="beats.html" class="text-gray-400 hover:text-blue-400 transition-colors">Beats</a></li>
+                        <li><a href="blog.html" class="text-gray-400 hover:text-blue-400 transition-colors">Blog</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-blue-400 transition-colors">About</a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-blue-400 transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-3 text-sm" style="color: var(--accent-cyan);">Connect</h4>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="https://discord.gg/zebiven" target="_blank" class="text-gray-400 hover:text-purple-400 transition-colors">
+                            <i class="fab fa-discord text-2xl"></i>
+                        </a>
+                        <a href="https://open.spotify.com/artist/07UXMoLz9coQ7N97pvZBYC" target="_blank" class="text-gray-400 hover:text-green-400 transition-colors">
+                            <i class="fab fa-spotify text-2xl"></i>
+                        </a>
+                        <a href="https://www.youtube.com/zebiven" target="_blank" class="text-gray-400 hover:text-red-400 transition-colors">
+                            <i class="fab fa-youtube text-2xl"></i>
+                        </a>
+                        <a href="https://www.instagram.com/zebiven" target="_blank" class="text-gray-400 hover:text-pink-400 transition-colors">
+                            <i class="fab fa-instagram text-2xl"></i>
+                        </a>
+                        <a href="https://www.tiktok.com/@zebiven" target="_blank" class="text-gray-400 hover:text-cyan-400 transition-colors">
+                            <i class="fab fa-tiktok text-2xl"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-6 text-center text-gray-500 text-sm">
+                <p>© 2025 Zebiven. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="enhanced-script.js"></script>
+</body>
+</html>

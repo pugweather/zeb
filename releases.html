@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Releases – Zebiven</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="enhanced-styles.css">
+</head>
+<body>
+    <div class="particles" id="particles"></div>
+    <header>
+        <nav class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="logo-container">
+                    <a href="index.html">
+                        <img src="https://zebiven.com/wp-content/uploads/2025/07/zeb_websitelog.png" alt="Zebiven" class="navbar-logo">
+                    </a>
+                </div>
+                <button id="mobile-menu-btn" class="lg:hidden text-gray-300 hover:text-cyan-400">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+                <ul class="hidden lg:flex space-x-8">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="releases.html" class="text-cyan-400">Releases</a></li>
+                    <li><a href="playlists.html">Playlists</a></li>
+                    <li><a href="kits-packs.html">Kits & Packs</a></li>
+                    <li><a href="beats.html">Beats</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <!-- Hero Section -->
+    <section class="py-20 px-6" style="background: linear-gradient(135deg, rgba(0, 0, 0, 0.9) 0%, rgba(10, 10, 10, 0.95) 100%);">
+        <div class="container mx-auto max-w-7xl">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h1 class="text-5xl md:text-6xl font-bold mb-6 glow-text" style="font-family: 'Syne', sans-serif;">my released songs</h1>
+                    <p class="text-xl mb-8 leading-relaxed" style="color: var(--text-secondary);">
+                        Stream my latest singles, EPs, and albums on all platforms
+                    </p>
+                    <a href="https://open.spotify.com/artist/07UXMoLz9coQ7N97pvZBYC" target="_blank" class="btn-primary" style="padding: 1rem 2.5rem; font-size: 1.1rem; background: #1DB954; display: inline-flex; align-items: center; gap: 0.75rem;">
+                        <i class="fab fa-spotify"></i> More on Spotify
+                    </a>
+                </div>
+                <div>
+                    <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=800&q=80" alt="Music" style="width: 100%; border-radius: 16px; box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest Releases (Spotify) -->
+    <section class="py-12 px-6">
+        <div class="container mx-auto max-w-7xl">
+            <div class="grid lg:grid-cols-2 gap-12">
+                <!-- Latest Release -->
+                <div>
+                    <h2 class="text-3xl font-bold mb-8 glow-text" style="font-family: 'Syne', sans-serif;">latest release</h2>
+                    <div class="glass-card releases-embed" style="padding: 0; overflow: hidden; border-radius: 12px; background: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255, 255, 255, 0.1);">
+                        <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/7uiDeyaOJIiNDG0PfuX3IE?utm_source=generator&theme=0" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                    </div>
+                </div>
+
+                <!-- Featured Release -->
+                <div>
+                    <h2 class="text-3xl font-bold mb-8 glow-text" style="font-family: 'Syne', sans-serif;">featured release</h2>
+                    <div class="glass-card releases-embed" style="padding: 0; overflow: hidden; border-radius: 12px; background: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255, 255, 255, 0.1);">
+                        <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/6GT4xDV0No12wq5yFfWs4g?utm_source=generator&theme=0" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- YouTube Releases (Songs, Beats, Syncs & More) -->
+    <section class="py-12 px-6" style="background: var(--secondary-dark);">
+        <div class="container mx-auto max-w-7xl">
+            <h2 class="text-3xl font-bold mb-8 glow-text text-center" style="font-family: 'Syne', sans-serif;">youtube releases (songs, beats, syncs & more)</h2>
+            
+            <!-- Video Slider -->
+            <div class="video-slider-container">
+                <div class="video-slider" id="videoSlider">
+                    <!-- Video 1 -->
+                    <div class="video-slide active">
+                        <div class="video-wrapper">
+                            <iframe src="https://www.youtube.com/embed/QXp5YjDuoO0" 
+                                    title="YouTube video player" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                                    allowfullscreen>
+                            </iframe>
+                        </div>
+                    </div>
+                    
+                    <!-- Video 2 -->
+                    <div class="video-slide">
+                        <div class="video-wrapper">
+                            <iframe src="https://www.youtube.com/embed/kLYw-0RW_HE" 
+                                    title="YouTube video player" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                                    allowfullscreen>
+                            </iframe>
+                        </div>
+                    </div>
+                    
+                    <!-- Video 3 -->
+                    <div class="video-slide">
+                        <div class="video-wrapper">
+                            <iframe src="https://www.youtube.com/embed/oiAyYvqfFjE" 
+                                    title="YouTube video player" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                                    allowfullscreen>
+                            </iframe>
+                        </div>
+                    </div>
+                    
+                    <!-- Video 4 -->
+                    <div class="video-slide">
+                        <div class="video-wrapper">
+                            <iframe src="https://www.youtube.com/embed/NxkCB85-vUw" 
+                                    title="YouTube video player" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                                    allowfullscreen>
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slider Navigation -->
+                <button class="slider-btn prev" id="prevBtn">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="slider-btn next" id="nextBtn">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+
+                <!-- Slider Dots -->
+                <div class="slider-dots">
+                    <span class="dot active" data-slide="0"></span>
+                    <span class="dot" data-slide="1"></span>
+                    <span class="dot" data-slide="2"></span>
+                    <span class="dot" data-slide="3"></span>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="https://www.youtube.com/zebiven?sub_confirmation=1" 
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="btn-primary" style="padding: 1rem 2.5rem; font-size: 1.1rem; background: #FF5252; color: white; display: inline-flex; align-items: center; gap: 0.75rem;">
+                    <i class="fab fa-youtube"></i> More Videos
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instagram -->
+    <section class="py-12 px-6">
+        <div class="container mx-auto max-w-7xl">
+            <h2 class="text-3xl font-bold mb-16 glow-text text-center" style="font-family: 'Syne', sans-serif;">instagram</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8" style="align-items: flex-end;">
+                <!-- Instagram Embed 1 -->
+                <div class="social-embed social-embed-side" style="padding: 1rem; border-radius: 16px; background: rgba(255, 255, 255, 0.02); border: 2px solid rgba(0, 229, 204, 0.3); box-shadow: 0 0 20px rgba(0, 229, 204, 0.2); transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);">
+                    <iframe class="instagram-media instagram-media-rendered" src="https://www.instagram.com/tv/Cfc2L-BDn20/embed/captioned/?cr=1&amp;v=14&amp;wp=108&amp;rd=https%3A%2F%2Fzebiven.com&amp;rp=%2Fmy-releases%2F" allowtransparency="true" allowfullscreen="true" frameborder="0" height="674" scrolling="no" style="background: rgba(255, 255, 255, 0.02); max-width: 540px; width: calc(100% - 2px); border-radius: 12px; border: 1px solid rgba(0, 229, 204, 0.3); box-shadow: none; display: block; margin: 0px 0px 12px; min-width: 326px; padding: 0px;"></iframe>
+                    <script src="//www.instagram.com/embed.js" defer=""></script>
+                </div>
+                
+                <!-- Instagram Embed 2 (Center - offset higher) -->
+                <div class="social-embed social-embed-center" style="padding: 1rem; border-radius: 16px; background: rgba(255, 255, 255, 0.02); border: 2px solid rgba(0, 229, 204, 0.3); box-shadow: 0 0 20px rgba(0, 229, 204, 0.2); transform: translateY(-30px); transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);">
+                    <iframe class="instagram-media instagram-media-rendered" src="https://www.instagram.com/p/CvbUg2wsDq1/embed/captioned/?cr=1&amp;v=14&amp;wp=108&amp;rd=https%3A%2F%2Fzebiven.com&amp;rp=%2Fmy-releases%2F" allowtransparency="true" allowfullscreen="true" frameborder="0" height="674" scrolling="no" style="background: rgba(255, 255, 255, 0.02); max-width: 540px; width: calc(100% - 2px); border-radius: 12px; border: 1px solid rgba(0, 229, 204, 0.3); box-shadow: none; display: block; margin: 0px 0px 12px; min-width: 326px; padding: 0px;"></iframe>
+                    <script src="//www.instagram.com/embed.js" defer=""></script>
+                </div>
+                
+                <!-- Instagram Embed 3 -->
+                <div class="social-embed social-embed-side" style="padding: 1rem; border-radius: 16px; background: rgba(255, 255, 255, 0.02); border: 2px solid rgba(0, 229, 204, 0.3); box-shadow: 0 0 20px rgba(0, 229, 204, 0.2); transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);">
+                    <iframe class="instagram-media instagram-media-rendered" src="https://www.instagram.com/p/B_ypjdnjtfN/embed/captioned/?cr=1&amp;v=14&amp;wp=108&amp;rd=https%3A%2F%2Fzebiven.com&amp;rp=%2Fmy-releases%2F" allowtransparency="true" allowfullscreen="true" frameborder="0" height="674" scrolling="no" style="background: rgba(255, 255, 255, 0.02); max-width: 540px; width: calc(100% - 2px); border-radius: 12px; border: 1px solid rgba(0, 229, 204, 0.3); box-shadow: none; display: block; margin: 0px 0px 12px; min-width: 326px; padding: 0px;"></iframe>
+                    <script src="//www.instagram.com/embed.js" defer=""></script>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TikTok -->
+    <section class="py-12 px-6">
+        <div class="container mx-auto max-w-7xl">
+            <h2 class="text-3xl font-bold mb-16 glow-text text-center" style="font-family: 'Syne', sans-serif;">tiktok</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8" style="align-items: flex-end;">
+                <!-- TikTok Embed 1 -->
+                <div class="social-embed social-embed-side" style="padding: 1rem; border-radius: 16px; background: rgba(255, 255, 255, 0.02); border: 2px solid rgba(0, 229, 204, 0.3); box-shadow: 0 0 20px rgba(0, 229, 204, 0.2); transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);">
+                    <blockquote class="tiktok-embed" cite="https://www.tiktok.com/@zebiven/video/7369735313465298219" data-video-id="7369735313465298219" style="max-width: 605px;min-width: 325px; background-color: rgba(255, 255, 255, 0.02);">
+                        <iframe name="__tt_embed__v7369735313465298219" sandbox="allow-popups allow-popups-to-escape-sandbox allow-scripts allow-top-navigation allow-same-origin" src="https://www.tiktok.com/embed/v2/7369735313465298219?lang=en-US&amp;referrer=https%3A%2F%2Fzebiven.com%2Fmy-releases%2F" style="width: 100%; height: 739px; display: block; visibility: unset; max-height: 739px; border: 0px solid transparent;"></iframe>
+                    </blockquote>
+                    <script async data-loading-method="user-interaction" src="https://www.tiktok.com/embed.js"></script>
+                </div>
+                
+                <!-- TikTok Embed 2 (Center - offset higher) -->
+                <div class="social-embed social-embed-center" style="padding: 1rem; border-radius: 16px; background: rgba(255, 255, 255, 0.02); border: 2px solid rgba(0, 229, 204, 0.3); box-shadow: 0 0 20px rgba(0, 229, 204, 0.2); transform: translateY(-30px); transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);">
+                    <blockquote class="tiktok-embed" cite="https://www.tiktok.com/@zebiven/video/7369072718794231083" data-video-id="7369072718794231083" style="max-width: 605px;min-width: 325px; background-color: rgba(255, 255, 255, 0.02);">
+                        <iframe name="__tt_embed__v7369072718794231083" sandbox="allow-popups allow-popups-to-escape-sandbox allow-scripts allow-top-navigation allow-same-origin" src="https://www.tiktok.com/embed/v2/7369072718794231083?lang=en-US&amp;referrer=https%3A%2F%2Fzebiven.com%2Fmy-releases%2F" style="width: 100%; height: 739px; display: block; visibility: unset; max-height: 739px; border: 0px solid transparent;"></iframe>
+                    </blockquote>
+                    <script async data-loading-method="user-interaction" src="https://www.tiktok.com/embed.js"></script>
+                </div>
+                
+                <!-- TikTok Embed 3 -->
+                <div class="social-embed social-embed-side" style="padding: 1rem; border-radius: 16px; background: rgba(255, 255, 255, 0.02); border: 2px solid rgba(0, 229, 204, 0.3); box-shadow: 0 0 20px rgba(0, 229, 204, 0.2); transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);">
+                    <blockquote class="tiktok-embed" cite="https://www.tiktok.com/@zebiven/video/7370450465361808682" data-video-id="7370450465361808682" style="max-width: 605px;min-width: 325px; background-color: rgba(255, 255, 255, 0.02);">
+                        <iframe name="__tt_embed__v7370450465361808682" sandbox="allow-popups allow-popups-to-escape-sandbox allow-scripts allow-top-navigation allow-same-origin" src="https://www.tiktok.com/embed/v2/7370450465361808682?lang=en-US&amp;referrer=https%3A%2F%2Fzebiven.com%2Fmy-releases%2F" style="width: 100%; height: 739px; display: block; visibility: unset; max-height: 739px; border: 0px solid transparent;"></iframe>
+                    </blockquote>
+                    <script async data-loading-method="user-interaction" src="https://www.tiktok.com/embed.js"></script>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- All My Songs -->
+    <section class="py-12 px-6">
+        <div class="container mx-auto max-w-7xl">
+            <h2 class="text-3xl font-bold mb-8 glow-text text-center" style="font-family: 'Syne', sans-serif;">all my songs</h2>
+            
+            <div class="glass-card releases-embed" style="padding: 2rem; background: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255, 255, 255, 0.1);">
+                <div style="position: relative; width: 100%; min-height: 400px; border-radius: 12px; overflow: hidden;">
+                    <iframe src="https://open.spotify.com/embed/artist/07UXMoLz9coQ7N97pvZBYC?utm_source=generator&theme=0" width="100%" height="500" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" style="border-radius: 12px;"></iframe>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="https://open.spotify.com/artist/07UXMoLz9coQ7N97pvZBYC" target="_blank" class="btn-primary" style="padding: 1rem 2.5rem; font-size: 1.1rem; background: #1DB954; display: inline-flex; align-items: center; gap: 0.75rem;">
+                    <i class="fab fa-spotify"></i> All Songs
+                </a>
+            </div>
+        </div>
+    </section>
+        <!-- Footer -->
+    <footer class="py-10 px-6 border-t border-gray-800">
+        <div class="container mx-auto max-w-7xl">
+            <div class="grid md:grid-cols-3 gap-16 mb-8">
+                <div>
+                    <h3 class="text-xl font-bold glow-text mb-3">ZEBIVEN</h3>
+                    <p class="text-gray-400 text-sm">Dark ambient production resources and anxiety-inducing soundscapes.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-3 text-sm" style="color: var(--accent-cyan);">Navigate</h4>
+                    <ul class="grid grid-cols-2 gap-x-4 gap-y-1 text-sm">
+                        <li><a href="index.html" class="text-gray-400 hover:text-blue-400 transition-colors">Home</a></li>
+                        <li><a href="releases.html" class="text-gray-400 hover:text-blue-400 transition-colors">Releases</a></li>
+                        <li><a href="playlists.html" class="text-gray-400 hover:text-blue-400 transition-colors">Playlists</a></li>
+                        <li><a href="kits-packs.html" class="text-gray-400 hover:text-blue-400 transition-colors">Kits & Packs</a></li>
+                        <li><a href="beats.html" class="text-gray-400 hover:text-blue-400 transition-colors">Beats</a></li>
+                        <li><a href="blog.html" class="text-gray-400 hover:text-blue-400 transition-colors">Blog</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-blue-400 transition-colors">About</a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-blue-400 transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-3 text-sm" style="color: var(--accent-cyan);">Connect</h4>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="https://discord.gg/zebiven" target="_blank" class="text-gray-400 hover:text-purple-400 transition-colors">
+                            <i class="fab fa-discord text-2xl"></i>
+                        </a>
+                        <a href="https://open.spotify.com/artist/07UXMoLz9coQ7N97pvZBYC" target="_blank" class="text-gray-400 hover:text-green-400 transition-colors">
+                            <i class="fab fa-spotify text-2xl"></i>
+                        </a>
+                        <a href="https://www.youtube.com/zebiven" target="_blank" class="text-gray-400 hover:text-red-400 transition-colors">
+                            <i class="fab fa-youtube text-2xl"></i>
+                        </a>
+                        <a href="https://www.instagram.com/zebiven" target="_blank" class="text-gray-400 hover:text-pink-400 transition-colors">
+                            <i class="fab fa-instagram text-2xl"></i>
+                        </a>
+                        <a href="https://www.tiktok.com/@zebiven" target="_blank" class="text-gray-400 hover:text-cyan-400 transition-colors">
+                            <i class="fab fa-tiktok text-2xl"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-6 text-center text-gray-500 text-sm">
+                <p> 2025 Zebiven. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="enhanced-script.js"></script>
+</body>
+</html>

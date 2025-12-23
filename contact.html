@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact – Zebiven</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="enhanced-styles.css">
+</head>
+<body>
+    <div class="particles" id="particles"></div>
+
+    <header>
+        <nav class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="logo-container">
+                    <a href="index.html">
+                        <img src="https://zebiven.com/wp-content/uploads/2025/07/zeb_websitelog.png" alt="Zebiven" class="navbar-logo">
+                    </a>
+                </div>
+                <button id="mobile-menu-btn" class="lg:hidden text-gray-300 hover:text-cyan-400">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+                <ul class="hidden lg:flex space-x-8">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="releases.html">Releases</a></li>
+                    <li><a href="playlists.html">Playlists</a></li>
+                    <li><a href="kits-packs.html">Kits & Packs</a></li>
+                    <li><a href="beats.html">Beats</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html" class="text-cyan-400">Contact</a></li>
+                </ul>
+            </div>
+            <div id="mobile-menu" class="hidden lg:hidden mt-4 space-y-2">
+                <a href="index.html" class="block py-2">Home</a>
+                <a href="releases.html" class="block py-2">Releases</a>
+                <a href="playlists.html" class="block py-2">Playlists</a>
+                <a href="kits-packs.html" class="block py-2">Kits & Packs</a>
+                <a href="beats.html" class="block py-2">Beats</a>
+                <a href="blog.html" class="block py-2">Blog</a>
+                <a href="about.html" class="block py-2">About Me</a>
+                <a href="contact.html" class="block py-2 text-cyan-400">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="py-32 px-6 text-center">
+        <div class="container mx-auto max-w-4xl">
+            <h1 class="text-6xl md:text-7xl font-bold mb-6 glow-text fade-in">
+                CONTACT
+            </h1>
+            <p class="text-xl text-gray-400 fade-in-delay-1">
+                Let's connect and create something dark
+            </p>
+        </div>
+    </section>
+
+
+    <!-- Contact Form -->
+    <section class="py-12 px-6">
+        <div class="container mx-auto max-w-4xl">
+            <div class="glass-card" style="padding: 3rem;">
+                <div class="mb-10">
+                    <h2 class="text-4xl font-bold mb-4 glow-text" style="font-family: 'Syne', sans-serif;">
+                        SEND US A MESSAGE
+                    </h2>
+                    <p class="text-lg" style="color: var(--text-secondary);">
+                        Whether it's collaboration, licensing, or just saying hi—reach out
+                    </p>
+                </div>
+
+                <form>
+                    <div class="grid md:grid-cols-2 gap-6 mb-6">
+                        <div>
+                            <label for="name" style="display: block; margin-bottom: 0.75rem; font-weight: 600; color: var(--text-primary);">Name</label>
+                            <input 
+                                type="text" 
+                                id="name"
+                                required 
+                                placeholder="Your name"
+                                style="width: 100%; padding: 1rem 1.25rem; font-size: 1rem; background: rgba(0, 0, 0, 0.4); border: 1.5px solid rgba(255, 255, 255, 0.1); border-radius: 10px; color: var(--text-primary); transition: all 0.3s ease;"
+                            >
+                        </div>
+
+                        <div>
+                            <label for="email" style="display: block; margin-bottom: 0.75rem; font-weight: 600; color: var(--text-primary);">Email</label>
+                            <input 
+                                type="email" 
+                                id="email"
+                                required 
+                                placeholder="your@email.com"
+                                style="width: 100%; padding: 1rem 1.25rem; font-size: 1rem; background: rgba(0, 0, 0, 0.4); border: 1.5px solid rgba(255, 255, 255, 0.1); border-radius: 10px; color: var(--text-primary); transition: all 0.3s ease;"
+                            >
+                        </div>
+                    </div>
+
+                    <div style="margin-bottom: 1.5rem;">
+                        <label for="contact-type" style="display: block; margin-bottom: 0.75rem; font-weight: 600; color: var(--text-primary);">Contact Type</label>
+                        <select id="contact-type" required style="width: 100%; padding: 1rem 1.25rem; font-size: 1rem; background: rgba(0, 0, 0, 0.4); border: 1.5px solid rgba(255, 255, 255, 0.1); border-radius: 10px; color: var(--text-primary); cursor: pointer;">
+                            <option value="">Select a category</option>
+                            <option value="collaboration">Collaboration</option>
+                            <option value="licensing">Beat Licensing</option>
+                            <option value="playlist">Playlist Submission</option>
+                            <option value="custom">Custom Kit Request</option>
+                            <option value="feedback">Feedback</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <div style="margin-bottom: 1.5rem;">
+                        <label for="subject" style="display: block; margin-bottom: 0.75rem; font-weight: 600; color: var(--text-primary);">Subject</label>
+                        <input 
+                            type="text" 
+                            id="subject"
+                            required 
+                            placeholder="Brief description of your inquiry"
+                            style="width: 100%; padding: 1rem 1.25rem; font-size: 1rem; background: rgba(0, 0, 0, 0.4); border: 1.5px solid rgba(255, 255, 255, 0.1); border-radius: 10px; color: var(--text-primary); transition: all 0.3s ease;"
+                        >
+                    </div>
+
+                    <div style="margin-bottom: 1.5rem;">
+                        <label for="message" style="display: block; margin-bottom: 0.75rem; font-weight: 600; color: var(--text-primary);">Message</label>
+                        <textarea 
+                            id="message"
+                            required 
+                            placeholder="Tell us more about your inquiry..."
+                            style="width: 100%; padding: 1rem 1.25rem; font-size: 1rem; background: rgba(0, 0, 0, 0.4); border: 1.5px solid rgba(255, 255, 255, 0.1); border-radius: 10px; color: var(--text-primary); min-height: 180px; resize: vertical; transition: all 0.3s ease; font-family: inherit;"
+                        ></textarea>
+                    </div>
+
+                    <div class="flex items-start gap-3 mb-8">
+                        <input 
+                            type="checkbox" 
+                            id="privacy" 
+                            required 
+                            class="mt-1 w-5 h-5 rounded"
+                            style="accent-color: var(--accent-cyan); cursor: pointer;"
+                        >
+                        <label for="privacy" class="text-sm" style="color: var(--text-secondary); line-height: 1.6; text-align: center;">
+                            I agree to the <a href="https://zebiven.com/privacy-policy/" style="color: var(--accent-cyan); text-decoration: underline;">Privacy Policy</a> 
+                            and understand my data will be processed according to the 
+                            <a href="https://zebiven.com/terms-and-conditions/" style="color: var(--accent-cyan); text-decoration: underline;">Terms of Service</a>
+                        </label>
+                    </div>
+
+                    <button type="submit" class="btn-primary" style="padding: 1rem 2.5rem; font-size: 1rem; width: 100%;">
+                        <strong>SEND MESSAGE</strong>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Connect With Me Section -->
+    <section class="py-20 px-6">
+        <div class="container mx-auto max-w-5xl">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold mb-3 glow-text" style="font-family: 'Syne', sans-serif;">
+                    Connect With Me
+                </h2>
+                <p class="text-lg" style="color: var(--text-secondary);">
+                    Follow me on social media and stay connected
+                </p>
+            </div>
+            
+            <div class="flex flex-wrap justify-center gap-6">
+                <a href="https://zebiven.com/contact/" target="_blank" class="glass-card" style="padding: 1.5rem 2rem; text-decoration: none; display: flex; flex-direction: column; align-items: center; gap: 0.75rem; min-width: 140px; transition: all 0.3s ease;">
+                    <i class="fas fa-envelope text-4xl text-cyan-400"></i>
+                    <span class="font-semibold" style="color: var(--text-primary);">Email</span>
+                </a>
+                
+                <a href="https://discord.gg/zebiven" target="_blank" class="glass-card" style="padding: 1.5rem 2rem; text-decoration: none; display: flex; flex-direction: column; align-items: center; gap: 0.75rem; min-width: 140px; transition: all 0.3s ease;">
+                    <i class="fab fa-discord text-4xl text-purple-400"></i>
+                    <span class="font-semibold" style="color: var(--text-primary);">Discord</span>
+                </a>
+                
+                <a href="https://open.spotify.com/artist/07UXMoLz9coQ7N97pvZBYC" target="_blank" class="glass-card" style="padding: 1.5rem 2rem; text-decoration: none; display: flex; flex-direction: column; align-items: center; gap: 0.75rem; min-width: 140px; transition: all 0.3s ease;">
+                    <i class="fab fa-spotify text-4xl text-green-400"></i>
+                    <span class="font-semibold" style="color: var(--text-primary);">Spotify</span>
+                </a>
+                
+                <a href="https://www.youtube.com/zebiven" target="_blank" class="glass-card" style="padding: 1.5rem 2rem; text-decoration: none; display: flex; flex-direction: column; align-items: center; gap: 0.75rem; min-width: 140px; transition: all 0.3s ease;">
+                    <i class="fab fa-youtube text-4xl text-red-400"></i>
+                    <span class="font-semibold" style="color: var(--text-primary);">YouTube</span>
+                </a>
+                
+                <a href="https://www.instagram.com/zebiven" target="_blank" class="glass-card" style="padding: 1.5rem 2rem; text-decoration: none; display: flex; flex-direction: column; align-items: center; gap: 0.75rem; min-width: 140px; transition: all 0.3s ease;">
+                    <i class="fab fa-instagram text-4xl text-pink-400"></i>
+                    <span class="font-semibold" style="color: var(--text-primary);">Instagram</span>
+                </a>
+                
+                <a href="https://zebiven.com" target="_blank" class="glass-card" style="padding: 1.5rem 2rem; text-decoration: none; display: flex; flex-direction: column; align-items: center; gap: 0.75rem; min-width: 140px; transition: all 0.3s ease;">
+                    <i class="fas fa-globe text-4xl text-cyan-400"></i>
+                    <span class="font-semibold" style="color: var(--text-primary);">Website</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="py-20 px-6" style="background: var(--secondary-dark);">
+        <div class="container mx-auto max-w-4xl">
+            <div class="text-center mb-8">
+                <h2 class="text-3xl md:text-4xl font-bold mb-3 glow-text" style="font-family: 'Syne', sans-serif;">
+                    Join My Newsletter
+                </h2>
+                <p class="text-base" style="color: var(--text-secondary);">
+                    Get exclusive production tips, new releases, and free kits delivered to your inbox
+                </p>
+            </div>
+            
+            <form class="newsletter-form" style="max-width: 600px; margin: 0 auto;">
+                <div class="flex flex-col sm:flex-row gap-4 items-stretch">
+                    <input 
+                        type="email" 
+                        placeholder="Enter your email address" 
+                        required
+                        style="flex: 1; padding: 18px 24px; font-size: 16px; background: rgba(0, 0, 0, 0.4); border: 1.5px solid rgba(255, 255, 255, 0.08); border-radius: 12px; color: var(--text-primary);"
+                    >
+                    <button 
+                        type="submit" 
+                        class="btn-primary"
+                        style="padding: 18px 48px; font-size: 16px; white-space: nowrap; min-width: 160px;">
+                        <strong>Subscribe</strong>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+        <!-- Footer -->
+    <footer class="py-10 px-6 border-t border-gray-800">
+        <div class="container mx-auto max-w-7xl">
+            <div class="grid md:grid-cols-3 gap-16 mb-8">
+                <div>
+                    <h3 class="text-xl font-bold glow-text mb-3">ZEBIVEN</h3>
+                    <p class="text-gray-400 text-sm">Dark ambient production resources and anxiety-inducing soundscapes.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-3 text-sm" style="color: var(--accent-cyan);">Navigate</h4>
+                    <ul class="grid grid-cols-2 gap-x-4 gap-y-1 text-sm">
+                        <li><a href="index.html" class="text-gray-400 hover:text-blue-400 transition-colors">Home</a></li>
+                        <li><a href="releases.html" class="text-gray-400 hover:text-blue-400 transition-colors">Releases</a></li>
+                        <li><a href="playlists.html" class="text-gray-400 hover:text-blue-400 transition-colors">Playlists</a></li>
+                        <li><a href="kits-packs.html" class="text-gray-400 hover:text-blue-400 transition-colors">Kits & Packs</a></li>
+                        <li><a href="beats.html" class="text-gray-400 hover:text-blue-400 transition-colors">Beats</a></li>
+                        <li><a href="blog.html" class="text-gray-400 hover:text-blue-400 transition-colors">Blog</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-blue-400 transition-colors">About</a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-blue-400 transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-3 text-sm" style="color: var(--accent-cyan);">Connect</h4>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="https://discord.gg/zebiven" target="_blank" class="text-gray-400 hover:text-purple-400 transition-colors">
+                            <i class="fab fa-discord text-2xl"></i>
+                        </a>
+                        <a href="https://open.spotify.com/artist/07UXMoLz9coQ7N97pvZBYC" target="_blank" class="text-gray-400 hover:text-green-400 transition-colors">
+                            <i class="fab fa-spotify text-2xl"></i>
+                        </a>
+                        <a href="https://www.youtube.com/zebiven" target="_blank" class="text-gray-400 hover:text-red-400 transition-colors">
+                            <i class="fab fa-youtube text-2xl"></i>
+                        </a>
+                        <a href="https://www.instagram.com/zebiven" target="_blank" class="text-gray-400 hover:text-pink-400 transition-colors">
+                            <i class="fab fa-instagram text-2xl"></i>
+                        </a>
+                        <a href="https://www.tiktok.com/@zebiven" target="_blank" class="text-gray-400 hover:text-cyan-400 transition-colors">
+                            <i class="fab fa-tiktok text-2xl"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-6 text-center text-gray-500 text-sm">
+                <p> 2025 Zebiven. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="enhanced-script.js"></script>
+</body>
+</html>

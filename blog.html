@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog – Zebiven</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="enhanced-styles.css">
+</head>
+<body>
+    <div class="particles" id="particles"></div>
+
+    <header>
+        <nav class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="logo-container">
+                    <a href="index.html">
+                        <img src="https://zebiven.com/wp-content/uploads/2025/07/zeb_websitelog.png" alt="Zebiven" class="navbar-logo">
+                    </a>
+                </div>
+                <button id="mobile-menu-btn" class="lg:hidden text-gray-300 hover:text-cyan-400">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+                <ul class="hidden lg:flex space-x-8">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="releases.html">Releases</a></li>
+                    <li><a href="playlists.html">Playlists</a></li>
+                    <li><a href="kits-packs.html">Kits & Packs</a></li>
+                    <li><a href="beats.html">Beats</a></li>
+                    <li><a href="blog.html" class="text-cyan-400">Blog</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div id="mobile-menu" class="hidden lg:hidden mt-4 space-y-2">
+                <a href="index.html" class="block py-2">Home</a>
+                <a href="releases.html" class="block py-2">Releases</a>
+                <a href="playlists.html" class="block py-2">Playlists</a>
+                <a href="kits-packs.html" class="block py-2">Kits & Packs</a>
+                <a href="beats.html" class="block py-2">Beats</a>
+                <a href="blog.html" class="block py-2 text-cyan-400">Blog</a>
+                <a href="about.html" class="block py-2">About Me</a>
+                <a href="contact.html" class="block py-2">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="py-20 px-6 text-center" style="background: var(--secondary-dark);">
+        <div class="container mx-auto max-w-5xl">
+            <h1 class="text-5xl md:text-6xl font-bold mb-6" style="font-family: 'Syne', sans-serif; color: var(--text-primary);">
+                Blog
+            </h1>
+            <p class="text-lg" style="color: var(--text-secondary); margin-bottom: 3rem;">
+                Production wisdom, mixing techniques, and dark ambient philosophy
+            </p>
+            
+            <!-- Search Bar -->
+            <div class="max-w-3xl mx-auto mb-8">
+                <div class="relative">
+                    <input 
+                        type="text" 
+                        id="blog-search"
+                        placeholder="Search articles..."
+                        style="width: 100%; padding: 18px 24px 18px 56px; font-size: 16px; background: rgba(0, 0, 0, 0.6); border: 1.5px solid rgba(255, 255, 255, 0.1); border-radius: 50px; color: var(--text-primary);"
+                    >
+                    <i class="fas fa-search" style="position: absolute; left: 24px; top: 50%; transform: translateY(-50%); color: var(--text-secondary); font-size: 18px;"></i>
+                </div>
+            </div>
+            
+            <!-- Category Filters -->
+            <div class="flex flex-wrap gap-3 justify-center">
+                <button class="category-btn active" data-category="all" style="padding: 12px 28px; background: rgba(0, 229, 204, 0.15); border: 1.5px solid var(--accent-cyan); border-radius: 50px; color: var(--accent-cyan); font-size: 14px; font-weight: 600; letter-spacing: 0.05em; transition: all 0.3s ease; cursor: pointer;">
+                    All Posts
+                </button>
+                <button class="category-btn" data-category="mixing" style="padding: 12px 28px; background: rgba(0, 0, 0, 0.4); border: 1.5px solid rgba(255, 255, 255, 0.1); border-radius: 50px; color: var(--text-secondary); font-size: 14px; font-weight: 600; letter-spacing: 0.05em; transition: all 0.3s ease; cursor: pointer;">
+                    Mixing
+                </button>
+                <button class="category-btn" data-category="gear" style="padding: 12px 28px; background: rgba(0, 0, 0, 0.4); border: 1.5px solid rgba(255, 255, 255, 0.1); border-radius: 50px; color: var(--text-secondary); font-size: 14px; font-weight: 600; letter-spacing: 0.05em; transition: all 0.3s ease; cursor: pointer;">
+                    Gear & Plugins
+                </button>
+                <button class="category-btn" data-category="mastering" style="padding: 12px 28px; background: rgba(0, 0, 0, 0.4); border: 1.5px solid rgba(255, 255, 255, 0.1); border-radius: 50px; color: var(--text-secondary); font-size: 14px; font-weight: 600; letter-spacing: 0.05em; transition: all 0.3s ease; cursor: pointer;">
+                    Mastering
+                </button>
+                <button class="category-btn" data-category="production" style="padding: 12px 28px; background: rgba(0, 0, 0, 0.4); border: 1.5px solid rgba(255, 255, 255, 0.1); border-radius: 50px; color: var(--text-secondary); font-size: 14px; font-weight: 600; letter-spacing: 0.05em; transition: all 0.3s ease; cursor: pointer;">
+                    Production Techniques
+                </button>
+                <button class="category-btn" data-category="playlisting" style="padding: 12px 28px; background: rgba(0, 0, 0, 0.4); border: 1.5px solid rgba(255, 255, 255, 0.1); border-radius: 50px; color: var(--text-secondary); font-size: 14px; font-weight: 600; letter-spacing: 0.05em; transition: all 0.3s ease; cursor: pointer;">
+                    Playlisting & Curation
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Posts Grid -->
+    <section class="py-12 px-6">
+        <div class="container mx-auto max-w-7xl">
+            <div class="flex flex-col gap-8">
+                <!-- Blog Post 1 -->
+                <a href="https://zebiven.com/reverb-parameters/" class="glass-card blog-card-link blog-post-card" data-category="mixing" style="text-decoration: none; display: block;">
+                    <article class="flex flex-col md:flex-row gap-6">
+                        <div class="relative rounded-lg overflow-hidden md:w-80 md:flex-shrink-0 h-56 bg-gradient-to-br from-orange-900 via-red-800 to-black flex items-center justify-center">
+                            <i class="fas fa-sliders-h text-7xl text-orange-400 opacity-30"></i>
+                        </div>
+                        <div class="flex-1 flex flex-col">
+                            <div class="mb-4">
+                                <span class="px-3 py-1 rounded-full text-xs" style="background: rgba(0, 229, 204, 0.1); color: var(--accent-cyan);">Mixing</span>
+                                <span class="text-sm ml-3" style="color: var(--text-dim);">Oct 11, 2025</span>
+                            </div>
+                            <h3 class="text-xl font-bold mb-3" style="color: var(--text-primary);">
+                                Reverb Parameters Explained – A Clear Guide for Music Producers
+                            </h3>
+                            <p class="text-sm mb-4 leading-relaxed" style="color: var(--text-secondary);">
+                                Reverb parameters control how your reverb sounds, from the first reflection to the final tail decay. Each parameter…
+                            </p>
+                            <span class="text-sm font-semibold mt-auto" style="color: var(--accent-cyan);">
+                                Read More <i class="fas fa-arrow-right ml-1"></i>
+                            </span>
+                        </div>
+                    </article>
+                </a>
+
+                <!-- Blog Post 2 -->
+                <a href="https://zebiven.com/eq-before-or-after-reverb/" class="glass-card blog-card-link blog-post-card" data-category="mixing" style="text-decoration: none; display: block;">
+                    <article class="flex flex-col md:flex-row gap-6">
+                        <div class="relative rounded-lg overflow-hidden md:w-80 md:flex-shrink-0 h-56 bg-gradient-to-br from-blue-900 via-cyan-800 to-black flex items-center justify-center">
+                            <i class="fas fa-sliders-h text-7xl text-blue-400 opacity-30"></i>
+                        </div>
+                        <div class="flex-1 flex flex-col">
+                            <div class="mb-4">
+                                <span class="px-3 py-1 rounded-full text-xs" style="background: rgba(0, 229, 204, 0.1); color: var(--accent-cyan);">Mixing</span>
+                                <span class="text-sm ml-3" style="color: var(--text-dim);">Dec 5, 2024</span>
+                            </div>
+                            <h3 class="text-xl font-bold mb-3" style="color: var(--text-primary);">
+                                EQ Before or After Reverb? The Complete Answer
+                            </h3>
+                            <p class="text-sm mb-4 leading-relaxed" style="color: var(--text-secondary);">
+                                Finally understand the eternal debate: where does EQ go in your reverb chain?
+                            </p>
+                            <span class="text-sm font-semibold mt-auto" style="color: var(--accent-cyan);">
+                                Read More <i class="fas fa-arrow-right ml-1"></i>
+                            </span>
+                        </div>
+                    </article>
+                </a>
+
+                <!-- Blog Post 3 -->
+                <a href="https://zebiven.com/blog/" class="glass-card blog-card-link blog-post-card" data-category="production" style="text-decoration: none; display: block;">
+                    <article class="flex flex-col md:flex-row gap-6">
+                        <div class="relative rounded-lg overflow-hidden md:w-80 md:flex-shrink-0 h-56 bg-gradient-to-br from-emerald-900 via-teal-800 to-black flex items-center justify-center">
+                            <i class="fas fa-microphone-alt text-7xl text-emerald-400 opacity-30"></i>
+                        </div>
+                        <div class="flex-1 flex flex-col">
+                            <div class="mb-4">
+                                <span class="px-3 py-1 rounded-full text-xs" style="background: rgba(0, 229, 204, 0.1); color: var(--accent-cyan);">Production Techniques</span>
+                                <span class="text-sm ml-3" style="color: var(--text-dim);">Nov 28, 2024</span>
+                            </div>
+                            <h3 class="text-xl font-bold mb-3" style="color: var(--text-primary);">
+                                Crafting Dark Ambient Textures from Scratch
+                            </h3>
+                            <p class="text-sm mb-4 leading-relaxed" style="color: var(--text-secondary);">
+                                Learn synthesis techniques to create unsettling, atmospheric pads and drones.
+                            </p>
+                            <span class="text-sm font-semibold mt-auto" style="color: var(--accent-cyan);">
+                                Read More <i class="fas fa-arrow-right ml-1"></i>
+                            </span>
+                        </div>
+                    </article>
+                </a>
+
+                <!-- Blog Post 4 -->
+                <a href="https://zebiven.com/blog/" class="glass-card blog-card-link blog-post-card" data-category="production" style="text-decoration: none; display: block;">
+                    <article class="flex flex-col md:flex-row gap-6">
+                        <div class="relative rounded-lg overflow-hidden md:w-80 md:flex-shrink-0 h-56 bg-gradient-to-br from-rose-900 via-pink-800 to-black flex items-center justify-center">
+                            <i class="fas fa-compact-disc text-7xl text-rose-400 opacity-30"></i>
+                        </div>
+                        <div class="flex-1 flex flex-col">
+                            <div class="mb-4">
+                                <span class="px-3 py-1 rounded-full text-xs" style="background: rgba(0, 229, 204, 0.1); color: var(--accent-cyan);">Production Techniques</span>
+                                <span class="text-sm ml-3" style="color: var(--text-dim);">Nov 20, 2024</span>
+                            </div>
+                            <h3 class="text-xl font-bold mb-3" style="color: var(--text-primary);">
+                                Lo-Fi Production: Essential Techniques
+                            </h3>
+                            <p class="text-sm mb-4 leading-relaxed" style="color: var(--text-secondary);">
+                                Master tape saturation, vinyl crackle, and bit crushing for authentic lo-fi vibes.
+                            </p>
+                            <span class="text-sm font-semibold mt-auto" style="color: var(--accent-cyan);">
+                                Read More <i class="fas fa-arrow-right ml-1"></i>
+                            </span>
+                        </div>
+                    </article>
+                </a>
+
+                <!-- Blog Post 5 -->
+                <a href="https://zebiven.com/blog/" class="glass-card blog-card-link blog-post-card" data-category="production" style="text-decoration: none; display: block;">
+                    <article class="flex flex-col md:flex-row gap-6">
+                        <div class="relative rounded-lg overflow-hidden md:w-80 md:flex-shrink-0 h-56 bg-gradient-to-br from-slate-900 via-gray-800 to-black flex items-center justify-center">
+                            <i class="fas fa-guitar text-7xl text-slate-400 opacity-30"></i>
+                        </div>
+                        <div class="flex-1 flex flex-col">
+                            <div class="mb-4">
+                                <span class="px-3 py-1 rounded-full text-xs" style="background: rgba(0, 229, 204, 0.1); color: var(--accent-cyan);">Production Techniques</span>
+                                <span class="text-sm ml-3" style="color: var(--text-dim);">Nov 12, 2024</span>
+                            </div>
+                            <h3 class="text-xl font-bold mb-3" style="color: var(--text-primary);">
+                                Minor Scales for Dark Melodies
+                            </h3>
+                            <p class="text-sm mb-4 leading-relaxed" style="color: var(--text-secondary);">
+                                Explore natural minor, harmonic minor, and phrygian modes for haunting progressions.
+                            </p>
+                            <span class="text-sm font-semibold mt-auto" style="color: var(--accent-cyan);">
+                                Read More <i class="fas fa-arrow-right ml-1"></i>
+                            </span>
+                        </div>
+                    </article>
+                </a>
+
+                <!-- Blog Post 6 -->
+                <a href="https://zebiven.com/blog/" class="glass-card blog-card-link blog-post-card" data-category="gear" style="text-decoration: none; display: block;">
+                    <article class="flex flex-col md:flex-row gap-6">
+                        <div class="relative rounded-lg overflow-hidden md:w-80 md:flex-shrink-0 h-56 bg-gradient-to-br from-violet-900 via-purple-800 to-black flex items-center justify-center">
+                            <i class="fas fa-headphones text-7xl text-violet-400 opacity-30"></i>
+                        </div>
+                        <div class="flex-1 flex flex-col">
+                            <div class="mb-4">
+                                <span class="px-3 py-1 rounded-full text-xs" style="background: rgba(0, 229, 204, 0.1); color: var(--accent-cyan);">Gear & Plugins</span>
+                                <span class="text-sm ml-3" style="color: var(--text-dim);">Nov 5, 2024</span>
+                            </div>
+                            <h3 class="text-xl font-bold mb-3" style="color: var(--text-primary);">
+                                Best VSTs for Ambient Production
+                            </h3>
+                            <p class="text-sm mb-4 leading-relaxed" style="color: var(--text-secondary);">
+                                My top plugin picks for creating atmospheric, cinematic soundscapes.
+                            </p>
+                            <span class="text-sm font-semibold mt-auto" style="color: var(--accent-cyan);">
+                                Read More <i class="fas fa-arrow-right ml-1"></i>
+                            </span>
+                        </div>
+                    </article>
+                </a>
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="https://zebiven.com/blog/" class="btn-secondary">
+                    Load More Articles
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Signup -->
+    <section class="py-20 px-6">
+        <div class="container mx-auto max-w-4xl">
+            <div class="glass-card text-center">
+                <i class="fas fa-envelope text-6xl text-cyan-400 opacity-50 mb-6"></i>
+                <h2 class="text-3xl font-bold mb-4 glow-text">Stay in the Loop</h2>
+                <p class="text-gray-400 mb-8 text-lg">
+                    Get production tips, new releases, and dark ambient insights delivered weekly
+                </p>
+                <form class="flex flex-col sm:flex-row gap-4 max-w-lg mx-auto">
+                    <input 
+                        type="email" 
+                        placeholder="your@email.com" 
+                        class="flex-1 px-6 py-3"
+                        required
+                    >
+                    <button type="submit" class="btn-primary whitespace-nowrap">
+                        Subscribe
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+        <!-- Footer -->
+    <footer class="py-10 px-6 border-t border-gray-800">
+        <div class="container mx-auto max-w-7xl">
+            <div class="grid md:grid-cols-3 gap-16 mb-8">
+                <div>
+                    <h3 class="text-xl font-bold glow-text mb-3">ZEBIVEN</h3>
+                    <p class="text-gray-400 text-sm">Dark ambient production resources and anxiety-inducing soundscapes.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-3 text-sm" style="color: var(--accent-cyan);">Navigate</h4>
+                    <ul class="grid grid-cols-2 gap-x-4 gap-y-1 text-sm">
+                        <li><a href="index.html" class="text-gray-400 hover:text-blue-400 transition-colors">Home</a></li>
+                        <li><a href="releases.html" class="text-gray-400 hover:text-blue-400 transition-colors">Releases</a></li>
+                        <li><a href="playlists.html" class="text-gray-400 hover:text-blue-400 transition-colors">Playlists</a></li>
+                        <li><a href="kits-packs.html" class="text-gray-400 hover:text-blue-400 transition-colors">Kits & Packs</a></li>
+                        <li><a href="beats.html" class="text-gray-400 hover:text-blue-400 transition-colors">Beats</a></li>
+                        <li><a href="blog.html" class="text-gray-400 hover:text-blue-400 transition-colors">Blog</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-blue-400 transition-colors">About</a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-blue-400 transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-3 text-sm" style="color: var(--accent-cyan);">Connect</h4>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="https://discord.gg/zebiven" target="_blank" class="text-gray-400 hover:text-purple-400 transition-colors">
+                            <i class="fab fa-discord text-2xl"></i>
+                        </a>
+                        <a href="https://open.spotify.com/artist/07UXMoLz9coQ7N97pvZBYC" target="_blank" class="text-gray-400 hover:text-green-400 transition-colors">
+                            <i class="fab fa-spotify text-2xl"></i>
+                        </a>
+                        <a href="https://www.youtube.com/zebiven" target="_blank" class="text-gray-400 hover:text-red-400 transition-colors">
+                            <i class="fab fa-youtube text-2xl"></i>
+                        </a>
+                        <a href="https://www.instagram.com/zebiven" target="_blank" class="text-gray-400 hover:text-pink-400 transition-colors">
+                            <i class="fab fa-instagram text-2xl"></i>
+                        </a>
+                        <a href="https://www.tiktok.com/@zebiven" target="_blank" class="text-gray-400 hover:text-cyan-400 transition-colors">
+                            <i class="fab fa-tiktok text-2xl"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-6 text-center text-gray-500 text-sm">
+                <p> 2025 Zebiven. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="enhanced-script.js"></script>
+</body>
+</html>
